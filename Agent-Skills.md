@@ -2,7 +2,10 @@ Agent skills are folders of instructions, scripts and resources that a coding ag
 
 ## Key points
 
-*None yet. Add findings from the reports below.*
+- Nearly every major coding agent reads SKILL.md skills. The portable core is `name`, `description` and a Markdown body. ([Agent Skills Report Dec 2026](Agent-Skills-Report-Dec-2026))
+- `.agents/skills/` is the shared folder most tools read; Claude Code documents only `.claude/skills/`, so ship skills in both. ([Agent Skills Report Dec 2026](Agent-Skills-Report-Dec-2026))
+- The most common failure is a skill not being used when it should be. Test triggering with near-miss queries and compare runs with and without the skill. ([Agent Skills Report Dec 2026](Agent-Skills-Report-Dec-2026))
+- Open skill registries have hosted malicious skills. Pin installs to a commit and read every file. ([Agent Skills Report Dec 2026](Agent-Skills-Report-Dec-2026))
 
 ## Open questions
 
@@ -15,3 +18,4 @@ Newest first.
 
 | Date | Report | Tool | Model | Status |
 |---|---|---|---|---|
+| 2026-12-15 | [Agent Skills Report Dec 2026](Agent-Skills-Report-Dec-2026) | Claude Code /deep-research | `claude-opus-5-5` | Unreviewed |
