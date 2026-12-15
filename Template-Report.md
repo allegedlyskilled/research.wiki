@@ -2,7 +2,7 @@
 
 | Field | Value |
 |---|---|
-| **Topic** | [*Topic Name*](Topic-Name) |
+| **Topic** | [*Topic Name*](https://github.com/allegedlyskilled/research/wiki/Topic-Name) |
 | **Date** | *YYYY-MM-DD* |
 | **Tool** | *Claude Code /deep-research, ChatGPT Deep Research, Gemini Deep Research, Perplexity, or None* |
 | **Model** | *Exact model ID, for example `claude-opus-5-5`, or None* |

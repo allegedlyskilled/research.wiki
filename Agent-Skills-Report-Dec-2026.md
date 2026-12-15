@@ -1,6 +1,6 @@
 | Field | Value |
 |---|---|
-| **Topic** | [Agent Skills](Agent-Skills) |
+| **Topic** | [Agent Skills](https://github.com/allegedlyskilled/research/wiki/Agent-Skills) |
 | **Date** | 2026-12-15 |
 | **Tool** | Claude Code /deep-research |
 | **Model** | `claude-opus-5-5` |
@@ -134,22 +134,22 @@ The security picture changes what "sharing" means. A published skill is closer t
 | [Anthropic: Donating Agent Skills](https://www.anthropic.com/news/donating-agent-skills-to-the-agentic-ai-foundation) | Yes | 22 Oct 2026, AAIF donation of name, org and domain, Block/OpenAI, MCP, 70 platforms, 1M/280M, roadmap quote. |
 | [GitHub: agentskills/agentskills](https://github.com/agentskills/agentskills) | Yes | README says code is Apache 2.0 and documentation is CC-BY-4.0. |
 | [Amp news](https://ampcode.com/news/agent-skills) | No | Supports 10 Dec 2025 date and all four folders; nothing about switching off .claude paths or model choosing skills. |
-| [GitHub changelog](https://github.blog/changelog/2025-12-18-github-copilot-now-supports-agent-skills/) | Yes | Redirects to blog.github.com same post; 18 Dec 2025, coding agent, CLI and VS Code Insiders agent mode. |
+| [GitHub changelog, Dec 2025](https://github.blog/changelog/2025-12-18-github-copilot-now-supports-agent-skills/) | Yes | Redirects to blog.github.com same post; 18 Dec 2025, coding agent, CLI and VS Code Insiders agent mode. |
 | [Cursor changelog 2.4](https://cursor.com/changelog/2-4) | Yes | Cursor 2.4 dated 22 Jan 2026 adds Agent Skills in editor and CLI. |
-| [GitHub changelog](https://github.blog/changelog/2026-07-29-copilot-code-review-agent-skills-and-mcp-now-generally-available) | Yes | Redirects to blog.github.com same post; 29 Jul 2026, code review skills and MCP generally available. |
-| [docs](https://docs.github.com/en/copilot/concepts/agents/about-agent-skills) | No | Supports folders and all seven surfaces, but page never mentions /skill-name invocation. |
-| [docs](https://docs.grok.com/build/agents-window/skills) | Yes | Supports folders, / invocation, paths/icon/color; Cloud Agents claim overbroad, synced ~/.cursor/skills can reach them. |
-| [docs](https://geminicli.com/docs/cli/skills/) | Yes | Supports folders, activate_skill, approval prompt, workspace over user precedence, Antigravity CLI banner dated 18 June 2026. |
-| [docs](https://docs.devin.ai/desktop/cascade/skills) | Yes | Supports Devin Desktop folders incl. legacy .windsurf, /skill-name, only name and description documented. |
-| [docs](https://opencode.ai/docs/skills) | Yes | Confirms .opencode/.claude/.agents folders, @skill-id, ID from file path, per-skill allow/ask/deny permissions. |
-| [docs](https://goose-docs.ai/docs/guides/context-engineering/using-skills) | Yes | Confirms .agents/skills, legacy .goose/.claude, model loading, /skills list. AAIF only shown via footer copyright and repo. |
-| [docs](https://docs.factory.ai/cli/configuration/skills) | No | Redirects to docs.factory.com. Folders and /skill-name confirmed, but page keeps custom slash commands separate, not merged. |
-| [Junie](https://junie.jetbrains.com/docs/agent-skills.html) | Yes | Table row confirmed. But page also lists .agents/skills, contradicting the claim Junie documents only .junie/skills. |
-| [Air](https://www.jetbrains.com/help/air/skills.html) | Yes | Confirms .agents/skills, agent-chosen or slash-menu invocation. No /skills command on Air page, only slash menu. |
-| [docs](https://docs.augmentcode.com/using-augment/skills.md) | Yes | Official Augment docs page on SKILL.md skills following agentskills.io spec. |
-| [docs](https://docs.docker.com/ai/docker-agent/features/skills/) | Yes | Official Docker Agent docs page on SKILL.md skill discovery and configuration. |
-| [docs](https://developers.cloudflare.com/agents/concepts/agent-skills/) | Yes | Official Cloudflare Agents docs page on SKILL.md skills and staged loading. |
-| [docs](https://docs.warp.dev/factories/factory-skills/) | Yes | Official Warp docs page on factory skills defined in SKILL.md files. |
+| [GitHub changelog, Jul 2026](https://github.blog/changelog/2026-07-29-copilot-code-review-agent-skills-and-mcp-now-generally-available) | Yes | Redirects to blog.github.com same post; 29 Jul 2026, code review skills and MCP generally available. |
+| [GitHub Docs: About agent skills](https://docs.github.com/en/copilot/concepts/agents/about-agent-skills) | No | Supports folders and all seven surfaces, but page never mentions /skill-name invocation. |
+| [Grok Build docs](https://docs.grok.com/build/agents-window/skills) | Yes | Supports folders, / invocation, paths/icon/color; Cloud Agents claim overbroad, synced ~/.cursor/skills can reach them. |
+| [Gemini CLI docs](https://geminicli.com/docs/cli/skills/) | Yes | Supports folders, activate_skill, approval prompt, workspace over user precedence, Antigravity CLI banner dated 18 June 2026. |
+| [Devin Desktop docs](https://docs.devin.ai/desktop/cascade/skills) | Yes | Supports Devin Desktop folders incl. legacy .windsurf, /skill-name, only name and description documented. |
+| [OpenCode docs](https://opencode.ai/docs/skills) | Yes | Confirms .opencode/.claude/.agents folders, @skill-id, ID from file path, per-skill allow/ask/deny permissions. |
+| [Goose docs](https://goose-docs.ai/docs/guides/context-engineering/using-skills) | Yes | Confirms .agents/skills, legacy .goose/.claude, model loading, /skills list. AAIF only shown via footer copyright and repo. |
+| [Factory docs](https://docs.factory.ai/cli/configuration/skills) | No | Redirects to docs.factory.com. Folders and /skill-name confirmed, but page keeps custom slash commands separate, not merged. |
+| [JetBrains Junie docs](https://junie.jetbrains.com/docs/agent-skills.html) | Yes | Table row confirmed. But page also lists .agents/skills, contradicting the claim Junie documents only .junie/skills. |
+| [JetBrains Air docs](https://www.jetbrains.com/help/air/skills.html) | Yes | Confirms .agents/skills, agent-chosen or slash-menu invocation. No /skills command on Air page, only slash menu. |
+| [Augment docs](https://docs.augmentcode.com/using-augment/skills.md) | Yes | Official Augment docs page on SKILL.md skills following agentskills.io spec. |
+| [Docker Agent docs](https://docs.docker.com/ai/docker-agent/features/skills/) | Yes | Official Docker Agent docs page on SKILL.md skill discovery and configuration. |
+| [Cloudflare Agents docs](https://developers.cloudflare.com/agents/concepts/agent-skills/) | Yes | Official Cloudflare Agents docs page on SKILL.md skills and staged loading. |
+| [Warp docs](https://docs.warp.dev/factories/factory-skills/) | Yes | Official Warp docs page on factory skills defined in SKILL.md files. |
 | [The New Stack](https://thenewstack.io/spacex-cursor-grok-build/) | No | Page returned HTTP 403, could not verify Cursor to Grok Build acquisition or rebrand dates. |
 | [agentskills.io: Adding skills support](https://agentskills.io/client-implementation/adding-skills-support.md) | Yes | All quotes confirmed: .agents convention, no mandated location, 4-6 levels, 2000 dirs, trust check, universal convention. |
 | [VS Code: Agent Skills](https://code.visualstudio.com/docs/copilot/customization/agent-skills) | Yes | Confirms disable-model-invocation true and user-invocable false with the stated effects. |
@@ -157,14 +157,14 @@ The security picture changes what "sharing" means. A published skill is closer t
 | [Anthropic: Skill authoring best practices](https://platform.claude.com/docs/en/agents-and-tools/agent-skills/best-practices) | Yes | All quotes found: third person, very smart, public good, 500 lines, head -100, MUST filter, no built-in eval runner. |
 | [agentskills.io: Optimizing descriptions](https://agentskills.io/skill-creation/optimizing-descriptions) | Yes | Confirms imperative phrasing, pushy, read this PDF, 20 queries, 3 runs, 60/40 split, no keyword stuffing, five iterations. |
 | [anthropics/skills skill-creator](https://github.com/anthropics/skills/blob/main/skills/skill-creator/SKILL.md) | Yes | Says Claude tends to "undertrigger" so make descriptions "pushy"; calls all-caps ALWAYS/NEVER a "yellow flag", explain reasoning. |
-| [Vercel](https://vercel.com/blog/agents-md-outperforms-skills-in-our-agent-evals) | Yes | 27 Jan 2026; 56% never invoked, 53/53/79/100%, 8KB index, MUST-invoke vs explore-first, model unnamed, skills for migrations. |
+| [Vercel: AGENTS.md outperforms skills](https://vercel.com/blog/agents-md-outperforms-skills-in-our-agent-evals) | Yes | 27 Jan 2026; 56% never invoked, 53/53/79/100%, 8KB index, MUST-invoke vs explore-first, model unnamed, skills for migrations. |
 | [Claude blog: Improving skill-creator](https://claude.com/blog/improving-skill-creator-test-measure-and-refine-agent-skills) | Yes | 3 Mar 2026; evals, benchmarks, blind A/B, description tuning 5 of 6; capability uplift vs more durable encoded preference. |
 | [Claude Code: plugin evals](https://code.claude.com/docs/en/plugin-evals) | Yes | v2.1.269+, three runs, fresh isolated session, no-plugin baseline, six graders, natural-phrasing finding, single run noisy, pin model. |
 | [arXiv:2602.12670v2](https://arxiv.org/abs/2602.12670v2) | Yes | Abstract: 86 tasks, 11 domains, 7,308 trajectories, +16.2pp, +4.5 to +51.9, 16 of 84 negative, self-generated no benefit. |
 | [agentskills.io: Evaluating skills](https://agentskills.io/skill-creation/evaluating-skills) | Yes | With/without skill or old version, clean context, concrete evidence for PASS, remove always-pass assertions; multiple runs implied, not "three". |
 | [GitHub Docs: Adding agent skills](https://docs.github.com/en/copilot/how-tos/copilot-on-github/customize-copilot/customize-cloud-agent/add-skills) | Yes | gh skill preview, CLI 2.90.0, subcommands, --agent, @TAG/@SHA, --pin, provenance frontmatter, publish --dry-run, not verified, shell pre-approval. |
 | [Claude Code: Create a marketplace](https://code.claude.com/docs/en/plugin-marketplaces) | Yes | Marketplace is a directory or repo with .claude-plugin/marketplace.json, added with claude plugin marketplace add. |
-| [Vercel](https://vercel.com/changelog/introducing-skills-the-open-agent-skills-ecosystem) | Yes | Announces the skills CLI and the skills.sh directory together; it is Vercel's own CLI. |
+| [Vercel: Introducing skills](https://vercel.com/changelog/introducing-skills-the-open-agent-skills-ecosystem) | Yes | Announces the skills CLI and the skills.sh directory together; it is Vercel's own CLI. |
 | [Claude Code: Manage plugins for your organization](https://code.claude.com/docs/en/plugins/org.md) | Yes | Managed settings, strictKnownMarketplaces, allowManagedPermissionRulesOnly ignores allowed-tools, plain skills outside allowlist. API workspace not on this page. |
 | [Claude Code: Plugin security](https://code.claude.com/docs/en/plugins/security.md) | Yes | anthropic-agent-skills is an official name; refused when sourced outside github.com/anthropics/. |
 | [anthropics/skills](https://github.com/anthropics/skills) | Yes | README: "demonstration and educational purposes only"; installs via anthropic-agent-skills; README says skills incl. document skills are Apache 2.0. |
@@ -175,7 +175,7 @@ The security picture changes what "sharing" means. A published skill is closer t
 
 ## Review notes
 
-The author opened every source on 2026-12-15. These points in the report are wrong or go further than the sources:
+The author tried every source on 2026-12-15. All but The New Stack loaded. These points in the report are wrong or go further than the sources:
 
 - **Junie reads `.agents/skills/` too.** Its docs list `.agents/skills/` (in trusted projects) and `~/.agents/skills/` as well as `.junie/skills/`, so Junie is not an exception to the shared folder.
 - **JetBrains Air has no `/skills` command.** Its skills appear in the `/` menu. "`/skills` lists them" is true only for Junie.
@@ -185,3 +185,9 @@ The author opened every source on 2026-12-15. These points in the report are wro
 - **Copilot row:** the cited page doesn't document `/skill-name` invocation.
 - **Cursor rename dates:** The New Stack returned an error, so the claim that reports date the rebrand inconsistently is unchecked. The rename itself is supported by Cursor's changelog banner.
 - **Smaller points:** Claude Code adds 14 frontmatter fields of its own, not "about fifteen". Claude Code syncs claude.ai skills every 10 minutes while active and every 40 when idle. `omnicogg` was first disclosed by JFrog, not found by Unit 42. Snyk's page is inconsistent about whether the 3,984 skills include skills.sh. Goose being maintained under AAIF rests on its site footer and GitHub org, not a statement.
+- **Citations that point at the wrong page or say less than the report:**
+  - The "MCP provides the connection" quote is on [Claude Code: Extend Claude Code](https://code.claude.com/docs/en/features-overview), not the Skills page. That page doesn't mention AGENTS.md, which the mechanisms table lists.
+  - The organisation page doesn't cover provisioning through the API workspace; [Skills for enterprise](https://platform.claude.com/docs/en/agents-and-tools/agent-skills/enterprise) does.
+  - The evaluating-skills guide recommends several runs per case but doesn't say "about three"; Claude Code's plugin evals default to three.
+  - The anthropics/skills README says "many" of its skills are Apache 2.0, plus the document skills. It doesn't say all of them are. The per-skill license files weren't opened.
+  - Both github.blog changelog links now redirect to the same posts on blog.github.com.

@@ -2,18 +2,18 @@ A wiki of research on AI: tools, models, agents and methods. Each topic page sum
 
 ## Topics
 
-- [Agent Evals](Agent-Evals)
-- [Agent Skills](Agent-Skills)
-- [AI Coding Agents](AI-Coding-Agents)
-- [Computer Use Agents](Computer-Use-Agents)
-- [Context Engineering](Context-Engineering)
-- [Fine-Tuning](Fine-Tuning)
-- [LLM Costs](LLM-Costs)
-- [Model Context Protocol](Model-Context-Protocol)
-- [Multi-Agent Systems](Multi-Agent-Systems)
-- [Open-Weight Models](Open-Weight-Models)
-- [Prompt Injection](Prompt-Injection)
-- [Retrieval-Augmented Generation](Retrieval-Augmented-Generation)
+- [Agent Evals](https://github.com/allegedlyskilled/research/wiki/Agent-Evals)
+- [Agent Skills](https://github.com/allegedlyskilled/research/wiki/Agent-Skills)
+- [AI Coding Agents](https://github.com/allegedlyskilled/research/wiki/AI-Coding-Agents)
+- [Computer Use Agents](https://github.com/allegedlyskilled/research/wiki/Computer-Use-Agents)
+- [Context Engineering](https://github.com/allegedlyskilled/research/wiki/Context-Engineering)
+- [Fine-Tuning](https://github.com/allegedlyskilled/research/wiki/Fine-Tuning)
+- [LLM Costs](https://github.com/allegedlyskilled/research/wiki/LLM-Costs)
+- [Model Context Protocol](https://github.com/allegedlyskilled/research/wiki/Model-Context-Protocol)
+- [Multi-Agent Systems](https://github.com/allegedlyskilled/research/wiki/Multi-Agent-Systems)
+- [Open-Weight Models](https://github.com/allegedlyskilled/research/wiki/Open-Weight-Models)
+- [Prompt Injection](https://github.com/allegedlyskilled/research/wiki/Prompt-Injection)
+- [Retrieval-Augmented Generation](https://github.com/allegedlyskilled/research/wiki/Retrieval-Augmented-Generation)
 
 ## How it's organised
 
@@ -23,4 +23,4 @@ A wiki of research on AI: tools, models, agents and methods. Each topic page sum
 
 ## Contributing
 
-Copy the [Report template](Template-Report) or the [Topic template](Template-Topic) and fill it in. If you use Claude Code, the [research skill](https://github.com/allegedlyskilled/research) builds the page for you and records the tool and model.
+Copy the [Report template](https://github.com/allegedlyskilled/research/wiki/Template-Report) or the [Topic template](https://github.com/allegedlyskilled/research/wiki/Template-Topic) and fill it in. If you use Claude Code, the [research skill](https://github.com/allegedlyskilled/research) builds the page for you and records the tool and model.
