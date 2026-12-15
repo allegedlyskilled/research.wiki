@@ -2,7 +2,18 @@ A wiki of research on AI: tools, models, agents and methods. Each topic page sum
 
 ## Topics
 
-*No topics yet. Start one from the [Topic template](Template-Topic).*
+- [Agent Evals](Agent-Evals)
+- [Agent Skills](Agent-Skills)
+- [AI Coding Agents](AI-Coding-Agents)
+- [Computer Use Agents](Computer-Use-Agents)
+- [Context Engineering](Context-Engineering)
+- [Fine-Tuning](Fine-Tuning)
+- [LLM Costs](LLM-Costs)
+- [Model Context Protocol](Model-Context-Protocol)
+- [Multi-Agent Systems](Multi-Agent-Systems)
+- [Open-Weight Models](Open-Weight-Models)
+- [Prompt Injection](Prompt-Injection)
+- [Retrieval-Augmented Generation](Retrieval-Augmented-Generation)
 
 ## How it's organised
 
@@ -12,4 +23,4 @@ A wiki of research on AI: tools, models, agents and methods. Each topic page sum
 
 ## Contributing
 
-Copy the [Report template](Template-Report) or the [Topic template](Template-Topic) and fill it in.
+Copy the [Report template](Template-Report) or the [Topic template](Template-Topic) and fill it in. If you use Claude Code, the [research skill](https://github.com/allegedlyskilled/research) builds the page for you and records the tool and model.
