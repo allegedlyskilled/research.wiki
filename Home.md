@@ -23,4 +23,4 @@ A wiki of research on AI: tools, models, agents and methods. Each topic page sum
 
 ## Contributing
 
-Copy the [Report template](https://github.com/allegedlyskilled/research/wiki/Template-Report) or the [Topic template](https://github.com/allegedlyskilled/research/wiki/Template-Topic) and fill it in. If you use Claude Code, the [research skill](https://github.com/allegedlyskilled/research) builds the page for you and records the tool and model.
+Pages live in the `wiki/` folder of the repository and reach this wiki when a pull request is merged. To add a page, copy the [Report template](https://github.com/allegedlyskilled/research/wiki/Template-Report) or the [Topic template](https://github.com/allegedlyskilled/research/wiki/Template-Topic) into that folder, fill it in, and open a pull request. If you use Claude Code, the [research skill](https://github.com/allegedlyskilled/research) builds the page, checks its sources and opens the pull request for you.

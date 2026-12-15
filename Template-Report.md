@@ -1,4 +1,4 @@
-> **How to use this template:** create a new page named after the topic and the month, for example *Open Weight Coding Models Report Dec 2026*. Copy this page's source into it, replace every *italic placeholder*, and delete this note. Reports are not edited after they are published. If something changes, add a newer report and update the topic page.
+> **How to use this template:** in the repository's `wiki/` folder, create a file named after the topic and the month, for example `Open-Weight-Coding-Models-Report-Dec-2026.md`. Copy this page's source into it, replace every *italic placeholder*, delete this note, and open a pull request. Link other pages as `Page-Name.md`. Reports are not edited after they are published. If something changes, add a newer report and update the topic page.
 
 | Field | Value |
 |---|---|

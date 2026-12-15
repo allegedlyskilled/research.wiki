@@ -1,4 +1,4 @@
-> **How to use this template:** create a new page named after the topic, for example *Open Weight Coding Models*. Copy this page's source into it, replace every *italic placeholder*, delete this note, and add the topic to the list on [Home](https://github.com/allegedlyskilled/research/wiki/Home).
+> **How to use this template:** in the repository's `wiki/` folder, create a file named after the topic, for example `Open-Weight-Coding-Models.md`. Copy this page's source into it, replace every *italic placeholder*, delete this note, add the topic to the list on [Home](https://github.com/allegedlyskilled/research/wiki/Home), and open a pull request.
 
 *One paragraph: what this topic is and where things stand today.*
 
