@@ -13,6 +13,7 @@ A wiki of research on AI: tools, models, agents and methods. Each topic page sum
 - [Multi-Agent Systems](https://github.com/allegedlyskilled/research/wiki/Multi-Agent-Systems)
 - [Open-Weight Models](https://github.com/allegedlyskilled/research/wiki/Open-Weight-Models)
 - [Prompt Injection](https://github.com/allegedlyskilled/research/wiki/Prompt-Injection)
+- [Recursive Self-Improvement](https://github.com/allegedlyskilled/research/wiki/Recursive-Self-Improvement)
 - [Retrieval-Augmented Generation](https://github.com/allegedlyskilled/research/wiki/Retrieval-Augmented-Generation)
 
 ## How it's organised
