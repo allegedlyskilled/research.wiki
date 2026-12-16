@@ -10,6 +10,7 @@ A wiki of research on AI: tools, models, agents and methods. Each topic page sum
 - [Fine-Tuning](https://github.com/allegedlyskilled/research/wiki/Fine-Tuning)
 - [LLM Costs](https://github.com/allegedlyskilled/research/wiki/LLM-Costs)
 - [Model Context Protocol](https://github.com/allegedlyskilled/research/wiki/Model-Context-Protocol)
+- [Model Distillation](https://github.com/allegedlyskilled/research/wiki/Model-Distillation)
 - [Multi-Agent Systems](https://github.com/allegedlyskilled/research/wiki/Multi-Agent-Systems)
 - [Open-Weight Models](https://github.com/allegedlyskilled/research/wiki/Open-Weight-Models)
 - [Prompt Injection](https://github.com/allegedlyskilled/research/wiki/Prompt-Injection)
