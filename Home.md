@@ -4,6 +4,7 @@ A wiki of research on AI: tools, models, agents and methods. Each topic page sum
 
 - [Agent Evals](https://github.com/allegedlyskilled/research/wiki/Agent-Evals)
 - [Agent Skills](https://github.com/allegedlyskilled/research/wiki/Agent-Skills)
+- [AI Code Review](https://github.com/allegedlyskilled/research/wiki/AI-Code-Review)
 - [AI Coding Agents](https://github.com/allegedlyskilled/research/wiki/AI-Coding-Agents)
 - [Computer Use Agents](https://github.com/allegedlyskilled/research/wiki/Computer-Use-Agents)
 - [Context Engineering](https://github.com/allegedlyskilled/research/wiki/Context-Engineering)
