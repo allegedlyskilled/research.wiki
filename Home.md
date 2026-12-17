@@ -4,6 +4,7 @@ A wiki of research on AI: tools, models, agents and methods. Each topic page sum
 
 - [Agent Evals](https://github.com/allegedlyskilled/research/wiki/Agent-Evals)
 - [Agent Skills](https://github.com/allegedlyskilled/research/wiki/Agent-Skills)
+- [AI Benchmarks](https://github.com/allegedlyskilled/research/wiki/AI-Benchmarks)
 - [AI Code Review](https://github.com/allegedlyskilled/research/wiki/AI-Code-Review)
 - [AI Coding Agents](https://github.com/allegedlyskilled/research/wiki/AI-Coding-Agents)
 - [AI Interpretability](https://github.com/allegedlyskilled/research/wiki/AI-Interpretability)
