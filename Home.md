@@ -7,6 +7,7 @@ A wiki of research on AI: tools, models, agents and methods. Each topic page sum
 - [AI Code Review](https://github.com/allegedlyskilled/research/wiki/AI-Code-Review)
 - [AI Coding Agents](https://github.com/allegedlyskilled/research/wiki/AI-Coding-Agents)
 - [AI Interpretability](https://github.com/allegedlyskilled/research/wiki/AI-Interpretability)
+- [Bot Traffic](https://github.com/allegedlyskilled/research/wiki/Bot-Traffic)
 - [Computer Use Agents](https://github.com/allegedlyskilled/research/wiki/Computer-Use-Agents)
 - [Context Engineering](https://github.com/allegedlyskilled/research/wiki/Context-Engineering)
 - [Fine-Tuning](https://github.com/allegedlyskilled/research/wiki/Fine-Tuning)
