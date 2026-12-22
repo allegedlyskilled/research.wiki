@@ -2,12 +2,14 @@ A wiki of research on AI: tools, models, agents and methods. Each topic page sum
 
 ## Topics
 
+- [Agent Autonomy](https://github.com/allegedlyskilled/research/wiki/Agent-Autonomy)
 - [Agent Evals](https://github.com/allegedlyskilled/research/wiki/Agent-Evals)
 - [Agent Skills](https://github.com/allegedlyskilled/research/wiki/Agent-Skills)
 - [AI Benchmarks](https://github.com/allegedlyskilled/research/wiki/AI-Benchmarks)
 - [AI Code Review](https://github.com/allegedlyskilled/research/wiki/AI-Code-Review)
 - [AI Coding Agents](https://github.com/allegedlyskilled/research/wiki/AI-Coding-Agents)
 - [AI Interpretability](https://github.com/allegedlyskilled/research/wiki/AI-Interpretability)
+- [AI Trust and Verification](https://github.com/allegedlyskilled/research/wiki/AI-Trust-and-Verification)
 - [Bot Traffic](https://github.com/allegedlyskilled/research/wiki/Bot-Traffic)
 - [Computer Use Agents](https://github.com/allegedlyskilled/research/wiki/Computer-Use-Agents)
 - [Context Engineering](https://github.com/allegedlyskilled/research/wiki/Context-Engineering)
