@@ -4,6 +4,7 @@ A wiki of research on AI: tools, models, agents and methods. Each topic page sum
 
 - [Agent Autonomy](https://github.com/allegedlyskilled/research/wiki/Agent-Autonomy)
 - [Agent Evals](https://github.com/allegedlyskilled/research/wiki/Agent-Evals)
+- [Agent Harnesses](https://github.com/allegedlyskilled/research/wiki/Agent-Harnesses)
 - [Agent Skills](https://github.com/allegedlyskilled/research/wiki/Agent-Skills)
 - [AI Benchmarks](https://github.com/allegedlyskilled/research/wiki/AI-Benchmarks)
 - [AI Code Review](https://github.com/allegedlyskilled/research/wiki/AI-Code-Review)
